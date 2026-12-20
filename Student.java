@@ -1,5 +1,8 @@
 package gitbasics;
 
 public class Student {
-    int number=3;
+    public static void main(String[] args) {
+        int number=3; 
+        System.out.println(number);       
+    }
 }
