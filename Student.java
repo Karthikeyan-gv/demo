@@ -1,5 +1,5 @@
 package gitbasics;
 
 public class Student {
-    int number=2;
+    int number=3;
 }
