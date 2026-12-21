@@ -2,7 +2,7 @@ package gitbasics;
 
 public class Student {
     public static void main(String[] args) {
-        int number=4; 
+        int number=50; 
         System.out.println(number);       
     }
 }
