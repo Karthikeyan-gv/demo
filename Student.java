@@ -17,3 +17,7 @@ class StudentAgeValidator{
         }
     }
 }
+
+class Test{
+    String msg="demo to test main restriction";
+}
