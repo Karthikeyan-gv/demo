@@ -7,3 +7,13 @@ public class Student {
         System.out.println("Ask anyting to ai...");
     }
 }
+
+class StudentAgeValidator{
+    public String ageValidator(int age){
+        if (age >0) {
+            return "valid age";
+        }else{
+            return "invalid age";
+        }
+    }
+}
